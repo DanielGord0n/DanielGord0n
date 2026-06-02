@@ -21,4 +21,4 @@ I’ve worked on AI platforms and backend systems used by 200+ daily users, and 
   Applied RL experiments focused on optimization and convergence behavior.
 
 ### Tech
-Python, TypeScript, Node.js, React, PostgreSQL, Docker, AWS, CI/CD
+Python, C++, TypeScript, Node.js, React, PostgreSQL, Docker, AWS, CI/CD
