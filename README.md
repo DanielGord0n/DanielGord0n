@@ -13,7 +13,7 @@ I’ve worked on AI platforms and backend systems used by 200+ daily users, and 
 ### Featured Projects
 - **AI WhatsApp Summarization Platform**  
   Production AI system for summarizing large conversational datasets at scale.
-- **TourSage – AI Tour Guide App**  
+- **TellTours – AI Tour Guide App**  
   AI-powered mobile app generating structured travel itineraries.
 - **wluNest – Student Housing Platform**  
   Full-stack web platform for searching and comparing student rentals.
