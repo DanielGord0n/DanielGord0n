@@ -37,13 +37,13 @@ It's React Native and Expo, with Node.js on Google Cloud Run and Firestore. More
 
 This is BS(47,46), the longest of the three. Solid green squares are +1 and faint ones are −1. Slide a copy of each row along by any number of places, multiply what lines up and add it all together, and you always get zero.
 
-Mathematicians think these exist at every length, but nobody has proved it, so each length has to be found. The unbroken list stopped at BS(44,43). I wrote and ran a C++ search across four supercomputers that added BS(45,44), BS(46,45) and BS(47,46). It used over two million core-hours. A Claude Code agent handled the daily routine of reading finished jobs, checking any hit with a separate program and sending out the next batch.
+Mathematicians think these exist at every length, but nobody has proved it, so each length has to be found. The unbroken list stopped at BS(44,43). I built and ran a C++ search across four supercomputers that added BS(45,44), BS(46,45) and BS(47,46). It used over two million core-hours. A Claude Code agent handled the daily routine of reading finished jobs, checking any hit with a separate program and sending out the next batch.
 
 The paper, with Ilias Kotsireas, is submitted and hasn't been peer reviewed yet. You can [check the sequences yourself](https://github.com/DanielGord0n/base-sequence-search#check-it-yourself) in a few seconds.
 
 ## Before that
 
-**MCG**, 2025 to 2026. I led a team of six building a 3D person who stands on a company's website and answers visitors out loud from the company's own documents. When only 1 question in 11 was finding anything, I traced it to thousands of files that had been indexed as gibberish and rebuilt how they were read.
+**MCG**, 2025 to 2026. I led a team of six building a 3D person who stands on a company's website and answers visitors out loud from the company's own documents. When only 1 question in 11 was finding anything, I traced it to about 4,350 stored passages that had been indexed as gibberish and rebuilt how the documents were read.
 
 **WellnessLiving**, 2026. I took an internal AI app from prototype to production on AWS with Terraform and automated its deployments.
 
